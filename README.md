@@ -1,0 +1,2 @@
+# TodoListBlazorWasm
+Learn Blazor basic
